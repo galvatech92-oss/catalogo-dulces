@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Dulces 🍬</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🍭 Catálogo de Dulces</h1>
+    <input type="text" id="buscador" placeholder="Buscar producto...">
+    <select id="filtroCategoria">
+      <option value="todos">Todas las categorías</option>
+      <option value="cacahuates">Cacahuates</option>
+      <option value="caramelo_duro">Caramelo duro</option>
+      <option value="frituras">Frituras</option>
+      <option value="galletas">Galletas</option>
+      <option value="gomitas">Gomitas</option>
+      <option value="otros">Otros</option>
+      <option value="papas">Papas</option>
+    </select>
+
+    <!-- Botón fijo del carrito -->
+    <button id="btnCarrito" class="carrito-btn">🛍️<span id="contadorCarrito">0</span></button>
+  </header>
+
+  <main id="contenedorProductos"></main>
+
+  <!-- Modal del carrito -->
+  <div id="modalCarrito" class="modal">
+    <div class="modal-contenido">
+      <span id="cerrarModal" class="cerrar">&times;</span>
+      <h2>🛒 Tu carrito</h2>
+      <div id="listaCarrito"></div>
+<p id="totalCarrito" class="total">Total: $0</p>
+
+<!-- 💸 Aviso de pago dentro del carrito -->
+<div id="mensajePago" class="mensaje-pago">
+  💸 <strong>Importante:</strong> La transferencia o depósito debe realizarse en esta cuenta
+  en menos de <strong>6 horas</strong> para respetar el precio del producto
+  y coordinar el envío vía WhatsApp.
+</div>
+
+<button id="btnFinalizar" class="finalizar">Finalizar compra por Whatsapp</button>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
